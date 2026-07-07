@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="navbar">
+    <div class="logo">🛒 ShopNest</div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="orders.html">Orders</a>
+        <span id="username"></span>
+    </div>
+</div>
+
+<div class="hero">
+    <h1>Find Best Products 🔥</h1>
+    <p>Premium shopping experience built with MERN stack</p>
+</div>
+
+<!-- SEARCH + FILTER -->
+<div class="controls">
+
+    <!-- SEARCH -->
+    <input id="searchBox" placeholder="Search products..." />
+
+    <!-- CATEGORY -->
+    <select id="category">
+        <option value="">All Categories</option>
+        <option value="Mobiles">Mobiles</option>
+        <option value="Fashion">Fashion</option>
+        <option value="Electronics">Electronics</option>
+    </select>
+
+    <!-- PRICE FILTER -->
+    <input id="minPrice" type="number" placeholder="Min Price">
+    <input id="maxPrice" type="number" placeholder="Max Price">
+
+    <button onclick="applyFilters()">Search</button>
+
+</div>
+
+<div id="products"></div>
+
+<footer>
+    © 2026 ShopNest | Premium UI
+</footer>
+
+<!-- 🔥 SCRIPTS -->
+<script src="script.js"></script>
+<script src="auth.js"></script>
+<script>
+
+    showUser();
+</script>
+</body>
+</html>

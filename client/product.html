@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ShopNest | Product Details</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="product.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+
+<nav class="navbar">
+
+<div class="logo">
+🛍 ShopNest
+</div>
+
+
+<div class="nav-links">
+
+<a href="index.html">Home</a>
+
+<a href="cart.html">Cart</a>
+
+<a href="orders.html">Orders</a>
+
+<a href="login.html">Login</a>
+
+<span id="username"></span>
+
+</div>
+
+</nav>
+
+
+
+
+
+<!-- ================= BREADCRUMB ================= -->
+
+
+<div class="breadcrumb">
+
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+Home
+
+</a>
+
+
+<span>/</span>
+
+
+<span id="categoryName">
+Category
+</span>
+
+
+<span>/</span>
+
+
+<span id="productTitle">
+Product
+</span>
+
+
+</div>
+
+
+
+
+
+<!-- ================= PRODUCT SECTION ================= -->
+
+
+<section class="product-section">
+
+
+
+<!-- ================= GALLERY ================= -->
+
+
+<div class="product-gallery">
+
+
+
+<div class="thumbnail-column" id="thumbnail-container">
+
+<!-- Images loaded dynamically -->
+
+</div>
+
+
+
+
+<div class="main-image-box">
+
+
+<span class="discount-badge">
+
+OFF
+
+</span>
+
+
+
+<button class="wishlist-btn">
+
+<i class="fa-regular fa-heart"></i>
+
+</button>
+
+
+
+<img id="main-image" src="">
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- ================= DETAILS ================= -->
+
+
+<div class="product-details">
+
+
+
+<span 
+class="category-chip"
+id="product-category">
+
+Category
+
+</span>
+
+
+
+<h1 id="product-name">
+
+Product Name
+
+</h1>
+
+
+
+
+<div class="rating-row">
+
+⭐ ⭐ ⭐ ⭐ ⭐
+
+<span id="reviews">
+
+Reviews
+
+</span>
+
+
+</div>
+
+
+
+
+
+
+<div class="price-box">
+
+
+<h2 id="product-price">
+
+₹0
+
+</h2>
+
+
+
+<del id="old-price">
+
+</del>
+
+
+<span id="discount">
+
+</span>
+
+
+
+</div>
+
+
+
+
+
+<p id="product-description">
+
+Loading product details...
+
+</p>
+
+
+
+
+
+
+
+<!-- SIZE -->
+
+<div 
+class="option-box"
+id="size-box">
+
+
+<h3>
+Select Size
+</h3>
+
+
+
+<div 
+class="sizes"
+id="size-container">
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- COLOR -->
+
+<div 
+class="option-box"
+id="color-box">
+
+
+<h3>
+Select Color
+</h3>
+
+
+
+<div 
+class="colors"
+id="color-container">
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- QUANTITY -->
+
+
+<div class="quantity-box">
+
+
+<h3>
+Quantity
+</h3>
+
+
+
+<div class="quantity">
+
+
+<button onclick="decreaseQty()">
+
+-
+
+</button>
+
+
+
+<span id="quantity">
+
+1
+
+</span>
+
+
+
+<button onclick="increaseQty()">
+
++
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- FEATURES -->
+
+
+<div class="features">
+
+
+<div>
+🚚 Free Delivery
+</div>
+
+
+<div>
+🔄 Easy Returns
+</div>
+
+
+<div>
+💳 Secure Payment
+</div>
+
+
+<div>
+✔ Genuine Product
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- BUTTONS -->
+
+
+<div class="action-buttons">
+
+<button  type="button" onclick="addToCart()">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+Add To Cart
+
+</button>
+
+
+<button  type="button" onclick="buyNow()">
+
+<i class="fa-solid fa-bolt"></i>
+
+Buy Now
+
+</button>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= SPECIFICATIONS ================= -->
+
+
+<section class="specifications">
+
+
+<h2>
+Product Details
+</h2>
+
+
+
+<div 
+id="specifications"
+class="specification-grid">
+
+
+<!-- Dynamic specifications -->
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<!-- ================= RELATED PRODUCTS ================= -->
+
+
+<section class="related">
+
+
+<h2>
+
+You May Also Like
+
+</h2>
+
+
+
+<div id="relatedProducts">
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+
+<footer>
+
+
+© 2026 ShopNest • All Products Store
+
+
+</footer>
+
+
+
+
+
+<script src="auth.js"></script>
+
+<script src="product.js"></script>
+
+
+</body>
+
+</html>
